@@ -1,21 +1,24 @@
 {
   "name": "garden",
   "version": "1.0.0",
-  "description": "Garden",
-  "main": "dist/src/cli.js",
+  "description": "Terminal Knowledge CLI",
   "bin": {
     "garden": "dist/bin/garden.js"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "dev": "node --loader ts-node/esm bin/garden.ts",
+    "dev": "ts-node-esm bin/garden.ts",
     "start": "node dist/bin/garden.js",
-    "test": "node --test --loader ts-node/esm tests/**/*.test.ts"
+    "garden": "node dist/bin/garden.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "dependencies": {
     "chalk": "^5.6.2",
     "commander": "^14.0.3",
